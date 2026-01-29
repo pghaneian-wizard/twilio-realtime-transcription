@@ -1,0 +1,33 @@
+{
+  "name": "twilio-realtime-transcription",
+  "version": "1.0.0",
+  "description": "Real-time voice call transcription system for Clawdbot/Twilio integration with Deepgram STT and ElevenLabs TTS",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": [
+    "twilio",
+    "media-streams",
+    "transcription",
+    "deepgram",
+    "elevenlabs",
+    "voice",
+    "clawdbot"
+  ],
+  "author": "pghaneian-wizard",
+  "license": "MIT",
+  "dependencies": {
+    "@deepgram/sdk": "^3.9.0",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "uuid": "^9.0.1",
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
